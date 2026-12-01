@@ -1,0 +1,22 @@
+{
+  "home_town": "TOWN_A",
+  "in_town_loop_miles": 2.0,
+  "dist_home": {
+    "TOWN_A": 1, "TOWN_B": 7, "TOWN_C": 17, "TOWN_D": 16,
+    "TOWN_E": 19, "TOWN_F": 26, "CITY_G": 55, "CITY_H": 62
+  },
+  "pairs": [
+    ["TOWN_A", "TOWN_B", 7], ["TOWN_A", "TOWN_C", 17], ["TOWN_A", "TOWN_E", 19],
+    ["TOWN_B", "TOWN_E", 12], ["TOWN_E", "TOWN_F", 8], ["TOWN_F", "CITY_G", 22],
+    ["CITY_G", "CITY_H", 10]
+  ],
+  "overrides": [
+    ["BURGERJOINT\\s+#1001", "TOWN_C"],
+    ["COFFEESHOP\\s+#2002", "TOWN_E"]
+  ],
+  "town_keywords": [
+    ["TOWN_B\\b", "TOWN_B"], ["TOWN_C\\b", "TOWN_C"], ["TOWN_D", "TOWN_D"],
+    ["TOWN_E", "TOWN_E"], ["TOWN_F", "TOWN_F"], ["CITY_G", "CITY_G"], ["CITY_H", "CITY_H"]
+  ],
+  "fuel_pattern": "(GAS-N-GO|FUELSTOP|QP STOP|PETROMART|EXIT 12 FUEL)"
+}

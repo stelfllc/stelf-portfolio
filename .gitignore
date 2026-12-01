@@ -1,0 +1,67 @@
+# === STELF PROTECTION GITIGNORE v3 ===
+# Seatbelt. The sanitizer is the airbag.
+
+# ---- PERSONAL DATA: ABSOLUTE BLOCK ----
+career-vault/
+*resume*
+*Resume*
+*tracker*
+*budget*
+*Budget*
+*.xlsx
+*.csv
+*.pdf
+*.docx
+~$*
+
+# ---- SECRETS & DATABASES ----
+.env
+.env.*
+*token*
+*secret*
+*session*
+*cookie*
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*_key*
+*.enc
+.credentials*
+credentials*
+creds*
+*.crt
+*.p12
+*.pfx
+*.kdbx
+id_rsa*
+.aws/
+.ssh/
+
+# ---- SCRAPER DATA & SNAPSHOTS (script publishes via git add -f) ----
+business_scout/
+*snapshot*
+*.bak
+
+# ---- CAPTURED PASTES ----
+pasted-content*
+
+# ---- BACKUPS & LOGS ----
+*.log
+*.old
+
+# ---- RUNTIME CONFIG (real towns stay local) ----
+towns_config.json
+*towns_config*
+
+# ---- PYTHON ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- OS NOISE ----
+Thumbs.db
+desktop.ini
+.DS_Store
